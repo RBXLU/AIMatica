@@ -20,7 +20,8 @@ public class AIMaticaClientGameTest implements FabricClientGameTest {
         try (TestSingleplayerContext world = context.worldBuilder()
                 .adjustSettings(s -> s.setGameMode(WorldCreationUiState.SelectedGameMode.CREATIVE))
                 .create()) {
-            world.getServer().runCommand("tp @a 0 -55 -14 0 30");
+            world.getServer().runCommand("setblock 0 -53 -18 stone");
+            world.getServer().runCommand("tp @a 0 -52 -18 0 25");
             world.getConnection().waitForChunksRender();
             Structure plan = PlanCompiler.compile(plan()).structure();
             context.runOnClient(mc -> Hologram.show(plan));
