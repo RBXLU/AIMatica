@@ -1,11 +1,11 @@
-.gradle/
-build/
-out/
-run/
+/.gradle/
+/build/
+/out/
+/run/
 .idea/
 *.iml
 .vscode/
-bin/
-remappedSrc/
+/bin/
+/remappedSrc/
 /config/
 /logs/
