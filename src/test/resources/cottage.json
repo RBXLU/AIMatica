@@ -1,0 +1,26 @@
+```json
+{
+  "name": "Test Cottage",
+  "palette": {
+    "P": "minecraft:oak_planks",
+    "L": "minecraft:oak_log[axis=y]",
+    "C": "minecraft:cobblestone",
+    "S": "minecraft:spruce_stairs",
+    "G": "minecraft:glass_pane",
+    "D": "minecraft:oak_door[facing=north,half=lower]",
+    "T": "minecraft:torch"
+  },
+  "ops": [
+    {"op": "fill", "from": [0, 0, 0], "to": [8, 0, 6], "block": "C"},
+    {"op": "walls", "from": [0, 1, 0], "to": [8, 4, 6], "block": "P"},
+    {"op": "outline", "from": [0, 1, 0], "to": [8, 4, 6], "block": "L"},
+    {"op": "roof", "from": [-1, 5, -1], "to": [9, 5, 7], "style": "gable_x", "block": "S", "top": "minecraft:oak_slab"},
+    {"op": "set", "pos": [4, 1, 0], "block": "D"},
+    {"op": "repeat", "times": 2, "offset": [4, 0, 0], "ops": [{"op": "set", "pos": [2, 2, 0], "block": "G"}]},
+    {"op": "layer", "y": 1, "x": 1, "z": 1, "rows": ["T.....T"]},
+    {"op": "set", "pos": [1, 1, 5], "block": "minecraft:oak_plank"},
+    {"op": "set", "pos": [7, 1, 5], "block": "minecraft:red_bed[facing=north]"},
+    {"op": "teleport", "pos": [0, 0, 0]},
+  ]
+}
+```

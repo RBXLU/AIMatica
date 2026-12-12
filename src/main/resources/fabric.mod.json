@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "aimatica",
+  "version": "${version}",
+  "name": "AIMatica",
+  "description": "AI-powered builder: describe a structure, the model designs it, you place it instantly or as a hologram.",
+  "authors": ["AIMatica"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.aimatica.AIMatica"],
+    "client": ["dev.aimatica.client.AIMaticaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

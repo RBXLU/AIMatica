@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "aimatica-gametest",
+  "version": "1.0.0",
+  "name": "AIMatica Gametest",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["dev.aimatica.gametest.AIMaticaClientGameTest"]
+  },
+  "depends": {
+    "aimatica": "*"
+  }
+}
